@@ -8,6 +8,7 @@ use App\Models\Notification;
 use App\Models\Donasi;
 
 /**
+ * @property int $id
  * @property string $username
  * @property string $email
  * @property string $password

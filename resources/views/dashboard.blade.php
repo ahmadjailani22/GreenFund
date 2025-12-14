@@ -607,10 +607,7 @@
 
                 <div class="col-md-4">
                     <div class="stat-card stat-purple">
-                        <div class="stat-icon"><i class="bi bi-coin"></i></div>git commit -m "Initial commit"
-git branch -M main
-git push -u origin main
-
+                        <div class="stat-icon"><i class="bi bi-coin"></i></div>
                         <div class="stat-value">Rp {{ number_format(Auth::user()->donasis()->sum('amount') ?? 0, 0, ',', '.') }}</div>
                         <div class="stat-label">Total Kontribusi</div>
                     </div>
